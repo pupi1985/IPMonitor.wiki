@@ -1,6 +1,6 @@
 #### Troubleshooting
 
-##### Enable logging
+##### Enable service logging
 
 If you have any issues running the application as a service/daemon you can add some debug information by changing the `files/jsw/wrapper.conf` file:
 
@@ -36,3 +36,20 @@ If the Java executable is not in your path you can either add it or update the f
 wrapper.java.command=java
 ```
 
+##### Faking an IP change
+
+IP Monitor expects the input of an URL to get a file and parse it looking for an IP address. However, this URL does not need to be strictly going through the HTTP protocol. This URL could point to your own local filesystem. That way you can create a file with an IP address, fetch the IP address from the file, manually edit the file and change the IP address in it and then fetch the IP address again. This will be processed as any IP change.
+
+In order to use the local filesystem just point to the appropriate file in the **Checking URL** field in the **Options->Monitor** menu. The syntax of the URL to use depends on the operative system. For example, to access the `ip.txt` file you should use the following syntax:
+
+ *  If using Linux/Mac input:
+
+    ```
+    file:///path-to-your-file/ip.txt
+    ```
+
+ *  If using Windows input:
+
+    ```
+    file:///C:/path-to-your-file/ip.txt
+    ```
