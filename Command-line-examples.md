@@ -24,7 +24,21 @@ dir
 
 ##### Linux
 
-Example 3:
+Example 1:
+```
+/bin/bash
+/home/gabriel/Desktop/test.sh
+--argument1
+argument2
+an-old-ip
+%OLDIP%
+a-new-ip
+%NEWIP%
+```
+
+##### MacOS
+
+Example 1:
 ```
 /Users/gabriel/Desktop/test.sh
 --argument1
