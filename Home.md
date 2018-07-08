@@ -7,3 +7,5 @@ Here are some useful links:
  *  [FAQ](./FAQ)
  *  [Screenshots](./Screenshots)
  *  [Troubleshooting](./Troubleshooting)
+
+Please, remember to go over **all** these links before creating an issue.
