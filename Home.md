@@ -2,7 +2,8 @@
 
 Here are some useful links:
 
- *  [Troubleshooting](./Troubleshooting)
- *  [Command line examples](./Command-line-examples)
  *  [Advanced paths configuration](./Advanced-paths-configuration)
+ *  [Command line examples](./Command-line-examples)
+ *  [FAQ](./FAQ)
  *  [Screenshots](./Screenshots)
+ *  [Troubleshooting](./Troubleshooting)
